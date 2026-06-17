@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="9ccf51b6940c48bdb4d64dfb637864f2" Name="Diagram1">
+        <EntityTypeShape EntityType="owndemo5Model.City" Width="1.5" PointX="5.75" PointY="6.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="owndemo5Model.Manufacturer" Width="1.5" PointX="0.75" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="owndemo5Model.Order" Width="1.5" PointX="3" PointY="13.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="owndemo5Model.OrderStatus" Width="1.5" PointX="0.75" PointY="12.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="owndemo5Model.PickUpPoint" Width="1.5" PointX="10.25" PointY="5.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="owndemo5Model.Product" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="owndemo5Model.ProductCategory" Width="1.5" PointX="0.75" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="owndemo5Model.ProductOrder" Width="1.5" PointX="5.25" PointY="2.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="owndemo5Model.Role" Width="1.5" PointX="1.5" PointY="18.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="owndemo5Model.Street" Width="1.5" PointX="8" PointY="5.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="owndemo5Model.Supplier" Width="1.5" PointX="0.75" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="owndemo5Model.sysdiagrams" Width="1.5" PointX="2.75" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="owndemo5Model.Unit" Width="1.5" PointX="0.75" PointY="10.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="owndemo5Model.User" Width="1.5" PointX="0.75" PointY="15.125" IsExpanded="true" />
+        <AssociationConnector Association="owndemo5Model.FK_Street_City" ManuallyRouted="false" />
+        <AssociationConnector Association="owndemo5Model.FK_Product_Manufacturer" ManuallyRouted="false" />
+        <AssociationConnector Association="owndemo5Model.FK_Order_OrderStatus" ManuallyRouted="false" />
+        <AssociationConnector Association="owndemo5Model.FK_Order_User" ManuallyRouted="false" />
+        <AssociationConnector Association="owndemo5Model.FK_ProductOrder_Order" ManuallyRouted="false" />
+        <AssociationConnector Association="owndemo5Model.FK_PickUpPoint_Street" ManuallyRouted="false" />
+        <AssociationConnector Association="owndemo5Model.FK_Product_ProductCategory" ManuallyRouted="false" />
+        <AssociationConnector Association="owndemo5Model.FK_Product_Supplier" ManuallyRouted="false" />
+        <AssociationConnector Association="owndemo5Model.FK_Product_Unit" ManuallyRouted="false" />
+        <AssociationConnector Association="owndemo5Model.FK_ProductOrder_Product" ManuallyRouted="false" />
+        <AssociationConnector Association="owndemo5Model.FK_User_Role" ManuallyRouted="false" />
+        <AssociationConnector Association="owndemo5Model.FK_Order_PickUpPoint" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

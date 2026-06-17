@@ -1,0 +1,36 @@
+﻿<Window x:Class="DemoVar5.Dialogs.AddEditOrder"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DemoVar5.Dialogs"
+        mc:Ignorable="d"
+        Title="AddEditOrder" Height="550" Width="700">
+    <Grid>
+        <ScrollViewer>
+            <StackPanel Margin="30,40,20,20">
+                <TextBlock x:Name="DialogTitle" FontSize="24" FontWeight="Medium"/>
+                <StackPanel Margin="0,20,0,0" HorizontalAlignment="Left">
+                    <TextBlock Text="номер заказа" Margin="0,0,0,10"/>
+                    <TextBox x:Name="orderNumberText" Margin="0,0,0,10" Width="250" Height="30"/>
+                    <TextBlock Text="дата заказа" Margin="0,0,0,10"/>
+                    <DatePicker x:Name="orderDateText" Margin="0,0,0,10" Width="250" Height="30"/>
+                    <TextBlock Text="дата поставки" Margin="0,0,0,10"/>
+                    <DatePicker x:Name="deliveryDateTex" Margin="0,0,0,10" Width="250" Height="30"/>
+                    <TextBlock Text="дата поставки" Margin="0,0,0,10"/>
+                    <ComboBox x:Name="pickupPointCombo" Margin="0,0,0,10" Width="250" Height="30" DisplayMemberPath="FullAdress"/>
+                    <TextBlock Text="Клиент" Margin="0,0,0,10"/>
+                    <ComboBox x:Name="ClientCombo" Margin="0,0,0,10" Width="250" Height="30" DisplayMemberPath="fullName"/>
+                    <TextBlock Text="код для заказа" Margin="0,0,0,10"/>
+                    <TextBox x:Name="codeText" Margin="0,0,0,10" Width="250" Height="30"/>
+                    <TextBlock Text="Статус" Margin="0,0,0,10"/>
+                    <ComboBox x:Name="StatusCombo" Margin="0,0,0,10" Width="250" Height="30" DisplayMemberPath="name"/>
+                    <StackPanel Orientation="Horizontal" Margin="0,10,0,0" HorizontalAlignment="Center">
+                        <Button Content="Add" Width="100" x:Name="AddBtn" Click="AddBtn_Click"/>
+                        <Button Content="Cancel" x:Name="CancelBtn" Click="CancelBtn_Click"  Width="100"/>
+                    </StackPanel>
+                </StackPanel>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Window>
